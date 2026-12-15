@@ -1,0 +1,10 @@
+{
+  "name": "ParkFlow Parking Management",
+  "short_name": "ParkFlow",
+  "description": "Parking management frontend for attendants",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#064e3b",
+  "icons": []
+}
